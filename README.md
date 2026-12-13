@@ -1,51 +1,91 @@
-# Mi portafolio personal
+# 🌐 Portafolio personal | Fabián Salcedo
 
-## Descripción
+Portafolio web desarrollado para presentar mis habilidades
+técnicas, formación académica y proyectos de desarrollo web.
 
-Este proyecto es mi portafolio personal,
-desarrollado como parte de mi formación
-en desarrollo web en TripleTen.
+Proyecto realizado durante mi formación en TripleTen.
 
-El objetivo es presentar mis habilidades,
-herramientas y proyectos mientras continúo
-aprendiendo desarrollo web.
+## 🚀 Demostración
 
-## Tecnologías utilizadas
+[Visitar mi portafolio](https://fabo2511.github.io/web_project_portfolio_es/)
+
+## 🛠️ Tecnologías utilizadas
 
 - HTML5
 - CSS3
 - Flexbox
 - CSS Grid
-- Metodología BEM
-- Diseño responsive
+- Media Queries
 - Git y GitHub
+- GitHub Pages
+- Figma
 
-## Características
+## 📋 Características
 
-- Presentación personal
-- Sección de habilidades y herramientas
-- Proyectos destacados
-- Sección de contacto
-- Diseño adaptable a diferentes dispositivos
+- Diseño adaptable a diferentes tamaños de pantalla.
+- Estructura HTML semántica.
+- Sección de presentación personal.
+- Sección de habilidades técnicas.
+- Tarjetas de proyectos destacados.
+- Enlaces de contacto.
+- Tipografías personalizadas.
+- Efectos visuales mediante CSS.
 
-## Proyectos
+## 📱 Diseño responsive
 
-### Cafetería Triple Espresso
+El diseño fue desarrollado y probado tomando como
+referencia los siguientes tamaños de pantalla:
 
-Página web de una cafetería desarrollada
-con HTML y CSS.
+| Dispositivo | Resolución de referencia |
+|-------------|--------------------------|
+| Escritorio | 1440 px |
+| Tableta | 768 px |
+| Móvil | 320 px |
 
-### Mi próximo proyecto web
+## 📚 Lo que aprendí
 
-Proyecto actualmente en desarrollo.
+Durante el desarrollo de este proyecto fortalecí
+mis conocimientos en:
 
-## Autor
+- Maquetación de interfaces a partir de Figma.
+- Organización de archivos y estilos CSS.
+- Posicionamiento de elementos con Flexbox y Grid.
+- Adaptación de interfaces mediante Media Queries.
+- Resolución de problemas de desbordamiento horizontal.
+- Control de versiones con Git.
+- Publicación de sitios web con GitHub Pages.
 
-Fabián Salcedo
+## 💻 Instalación y ejecución
 
-## Enlace al sitio web
+1. Clonar el repositorio:
 
-Puedes visitar mi portafolio publicado en GitHub Pages:
+    git clone https://github.com/fabo2511/web_project_portfolio_es.git
+
+2. Abrir la carpeta del proyecto en Visual Studio Code.
+
+3. Ejecutar index.html con Live Server o abrirlo
+   directamente en el navegador.
+
+## 🔮 Próximas mejoras
+
+- Incorporar nuevos proyectos de JavaScript.
+- Implementar un selector de tema claro y oscuro.
+- Agregar funcionalidades interactivas.
+- Mejorar la accesibilidad del sitio.
+
+## 👨‍💻 Autor
+
+**Edgar Fabián Salcedo Salcedo**
+
+Estudiante de Ingeniería de Software y Desarrollo Web.
+
+- [GitHub](https://github.com/fabo2511)
+- [LinkedIn](https://www.linkedin.com/in/fabian-salcedo-b69213306/)
+- [Portafolio](https://fabo2511.github.io/web_project_portfolio_es/)
+
+---
+
+Desarrollado como parte de mi formación profesional en TripleTen.
 
 [Ver mi portafolio](https://fabo2511.github.io/web_project_portfolio_es/)
 
